@@ -60,7 +60,6 @@
 <ul>
   <li>🔭 I’m currently working on System Development</li>
   <li>👯 I’m looking to collaborate on any project</li>
-  <li>🤔 I’m looking for help with job opportunities</li>
   <li>💬 Ask me about LGPD and Hacking</li>
   <li>⚡ Fun fact: I like to create innovative projects</li>
   <li>🎮 I like to stream games sometimes</li>
